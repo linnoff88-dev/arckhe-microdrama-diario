@@ -1,6 +1,6 @@
 # microdrama-diario
 
-[![microdrama-diario — your 60-second soap opera, one episode a day](guia/assets/banner-en.jpg)](https://inematds.github.io/microdrama-diario/guia/en/)
+[![microdrama-diario — your 60-second soap opera, one episode a day](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-microdrama-diario/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -12,7 +12,7 @@ You want to publish a short soap opera every day, but you don’t have actors, a
 
 ## 📖 User guide
 
-Complete guide, with the two sample episodes: **https://inematds.github.io/microdrama-diario/guia/en/**
+Complete guide, with the two sample episodes: **https://linnoff88-dev.github.io/arckhe-microdrama-diario/guia/en/**
 
 ## What’s here
 

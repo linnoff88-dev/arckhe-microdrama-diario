@@ -2,23 +2,24 @@
 
 <html lang="en">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
 <title>microdrama-diario — Your 60-second soap opera, one episode a day</title>
 <meta content="Short vertical soap operas are among the most engaging formats on Reels, TikTok, and Shorts, but filming takes a cast, a camera, and days of work. With a daily microdrama, you write the idea in one line and Claude Code builds the episode with dubbed dialogue in your language (the examples are in Portuguese)." name="description"/>
-<link href="https://inematds.github.io/microdrama-diario/guia/" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/microdrama-diario/guia/en/" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/microdrama-diario/guia/es/" hreflang="es" rel="alternate"/>
+<link href="https://linnoff88-dev.github.io/arckhe-microdrama-diario/guia/" hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-microdrama-diario/guia/en/" hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-microdrama-diario/guia/es/" hreflang="es" rel="alternate"/>
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&amp;family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;600&amp;display=swap" rel="stylesheet"/>
 <style>
   :root{
-    --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730;
-    --txt:#e9e9ee; --mut:#9a9aa6; --amb:#E2A23B; --amb2:#f0c070; --sky:#38bdf8; --pro:#cbd5e1;
+    --bg:#0a0a14; --bg2:#14141f; --card:#1a1a2e; --line:#26263a;
+    --txt:#e8e6e0; --mut:#9a97a8; --amb:#6C67BD; --amb2:#aa85b1; --sky:#697B93; --pro:#cbd5e1;
     color-scheme:dark;
   }
   body.light{
-    --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea;
-    --txt:#1a1a22; --mut:#5b5b68; --amb:#b9791d; --amb2:#a16207; --sky:#0369a1; --pro:#b45309;
+    --bg:#0a0a14; --bg2:#14141f; --card:#ffffff; --line:#e1e3ea;
+    --txt:#1a1a22; --mut:#5b5b68; --amb:#6C67BD; --amb2:#6C67BD; --sky:#697B93; --pro:#b45309;
     color-scheme:light;
   }
   body.light .hero .glow{opacity:.5}
@@ -38,8 +39,8 @@
   nav .brand{display:flex;align-items:center;gap:8px;font-family:Sora;font-weight:800;letter-spacing:-.02em;color:var(--amb);white-space:nowrap}
   nav .brand .emoji{font-size:1.25rem}
   nav .sep{color:var(--mut);opacity:.45}
-  nav .inema{color:var(--sky);font-weight:600;font-size:.88rem;font-family:Sora}
-  nav .inema:hover{filter:brightness(1.15)}
+  nav .arckhe{color:var(--sky);font-weight:600;font-size:.88rem;font-family:Sora}
+  nav .arckhe:hover{filter:brightness(1.15)}
   nav .pro{color:var(--pro);font-weight:600;font-size:.88rem;font-family:Sora}
   nav .pro:hover{filter:brightness(1.15)}
   nav .clubpro{display:inline-flex;align-items:center;gap:6px}
@@ -49,7 +50,7 @@
   .lang a{color:var(--mut);padding:.2em .45em;border-radius:6px} .lang a.on{color:var(--amb);background:rgba(226,162,59,.12)}
   .tgl{background:var(--bg2);border:1px solid var(--line);color:var(--txt);width:38px;height:38px;border-radius:10px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;font-size:1.05rem}
   .tgl:hover{border-color:var(--amb)}
-  .btn{display:inline-block;background:var(--amb);color:#1a1206;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
+  .btn{display:inline-block;background:var(--amb);color:#0a0a14;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
   .btn.ghost{background:transparent;color:var(--txt);border:1px solid var(--line)}
   @media(max-width:1300px){nav .links{gap:14px;font-size:.86rem}}
   @media(max-width:1180px){nav .links a.sec[href="#dia"]{display:none}}
@@ -86,7 +87,7 @@
   .step{display:grid;grid-template-columns:46px minmax(0,1fr);gap:16px;margin-bottom:26px}
   .step>div{min-width:0}
   p code,li code,td code{overflow-wrap:anywhere}
-  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#1a1206;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
+  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#0a0a14;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
   .step h3{font-size:1.12rem;margin-bottom:.3em}
   .step p{color:var(--mut);margin:.2em 0 .7em}
   .phase{display:flex;gap:14px;padding:16px 0;border-bottom:1px solid var(--line)}
@@ -130,9 +131,9 @@
 <a class="brand" href="#top"><span class="emoji">🎬</span> microdrama-diario</a>
 <span class="sep">|</span>
 <span class="clubpro">
-<a class="inema" href="https://inema.club" rel="noopener" target="_blank">INEMA.CLUB</a>
+<a class="arckhe" href="https://linnoff88-dev.github.io/arckhe-microdrama-diario" rel="noopener" target="_blank">ARCKHÉ AI</a>
 <span class="sep">-</span>
-<a class="pro" href="https://inema.pro" rel="noopener" target="_blank">PRO</a>
+<a class="pro" href="https://linnoff88-dev.github.io/arckhe-microdrama-diario" rel="noopener" target="_blank">PRO</a>
 </span>
 <div class="links">
 <a class="sec" href="#video">Video</a>
@@ -143,7 +144,7 @@
 <a class="sec" href="#tecnico">Toolkit (technical)</a>
 <span class="lang"><a href="../">PT</a><a class="on" href="../en/">EN</a><a href="../es/">ES</a></span>
 <button aria-label="Toggle theme" class="tgl" id="themeToggle" title="Toggle theme">🌙</button>
-<a class="btn" href="https://github.com/inematds/microdrama-diario" rel="noopener" target="_blank">GitHub</a>
+<a class="btn" href="https://github.com/linnoff88-dev/arckhe-microdrama-diario" rel="noopener" target="_blank">GitHub</a>
 </div>
 </div></nav>
 <header class="hero" id="top">
@@ -155,17 +156,17 @@
 <p class="lead">Short vertical soap operas are among the most engaging formats on Reels, TikTok, and Shorts. You want to post one every day, but you don't have a cast, a camera, or days to film. And AI on its own changes a character's face, speaks in English, and wastes credits. With the <strong>daily microdrama</strong>, you write the idea in one line and get a one-minute vertical episode, with dialogue dubbed in your language (the examples are in Portuguese).</p>
 <div class="cta">
 <a class="btn" href="#episodios">Watch the episodes</a>
-<a class="btn ghost" href="https://github.com/inematds/microdrama-diario" rel="noopener" target="_blank">View on GitHub</a>
+<a class="btn ghost" href="https://github.com/linnoff88-dev/arckhe-microdrama-diario" rel="noopener" target="_blank">View on GitHub</a>
 </div>
 </div>
-<figure><img alt="Daily soap opera: vertical drama scene with a phone, a clapperboard, and golden light" src="../assets/banner-en.jpg"/></figure>
+<figure><img alt="Daily soap opera: vertical drama scene with a phone, a clapperboard, and golden light" src="../assets/../capa/capa.png"/></figure>
 </div>
 </header>
 <section class="resumo" id="resumo"><div class="wrap">
 <span class="chip">In a nutshell</span>
 <p>You want to publish a short soap opera every day, but you don't have actors, a camera, or time to film. <strong>microdrama-diario</strong> is a free toolkit for Claude Code (Anthropic's coding assistant that works in a folder on your computer): you describe the series in one line, and it writes episodes checked against 5 storytelling rules. Codex (ChatGPT's assistant, which also creates images) makes the storyboard, a page with one frame for each scene, and Kling (an AI video generator) animates the frames, only after you approve the price. The dialogue is dubbed in your chosen language, with each character's voice timed to their lip movements. You need Claude, ChatGPT, and Kling subscriptions, plus someone who knows how to open a computer terminal.</p>
 <p>The toolkit, prompts, and examples are in Portuguese, and the dialogue can be in the language you choose in the brief.</p>
-<figure style="margin:22px 0 0;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img alt="Daily microdrama: a one-line idea, a script checked against 5 rules, character sheets, a storyboard, Kling video, and dialogue in the chosen language" loading="lazy" src="../assets/banner-grade-en.jpg" style="width:100%;display:block"/></figure>
+<figure style="margin:22px 0 0;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img alt="Daily microdrama: a one-line idea, a script checked against 5 rules, character sheets, a storyboard, Kling video, and dialogue in the chosen language" loading="lazy" src="../assets/../capa/capa.png" style="width:100%;display:block"/></figure>
 </div></section>
 <section id="video"><div class="wrap">
 <span class="chip">Video</span>
@@ -289,7 +290,7 @@
 <div class="step"><div class="b">1</div><div>
 <h3>Download the toolkit and create your series</h3>
 <p>Copy the template folder using your series name, and open Claude Code inside it.</p>
-<pre><span class="k">git clone https://github.com/inematds/microdrama-diario</span>
+<pre><span class="k">git clone https://github.com/linnoff88-dev/arckhe-microdrama-diario</span>
 <span class="k">cd microdrama-diario</span>
 <span class="k">cp -r serie-modelo minha-serie && cd minha-serie && claude</span></pre>
 </div></div>
@@ -352,8 +353,8 @@
 <div class="wrap">
 <div class="pill">Claude Code</div><div class="pill">Codex</div><div class="pill">Kling</div><div class="pill">Chatterbox</div><div class="pill">MIT</div>
 <p style="margin-top:18px">microdrama-diario — daily microdrama ·
-      <a href="https://github.com/inematds/microdrama-diario">inematds/microdrama-diario</a> ·
-      <a href="https://inema.club">INEMA.CLUB</a></p>
+      <a href="https://github.com/linnoff88-dev/arckhe-microdrama-diario">linnoff88-dev/microdrama-diario</a> ·
+      <a href="https://linnoff88-dev.github.io/arckhe-microdrama-diario">ARCKHÉ AI</a></p>
 </div>
 </footer>
 <script>

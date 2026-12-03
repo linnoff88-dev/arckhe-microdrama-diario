@@ -2,23 +2,24 @@
 
 <html lang="pt-BR">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
 <title>microdrama-diario — Sua novela de 60 segundos, um episódio por dia</title>
 <meta content="Novela curta vertical é o que mais prende no Reels, TikTok e Shorts, mas filmar pede elenco, câmera e dias. Com a micronovela diária, você escreve a ideia em uma linha e o Claude Code monta o episódio com falas em português." name="description"/>
-<link href="https://inematds.github.io/microdrama-diario/guia/" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/microdrama-diario/guia/en/" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/microdrama-diario/guia/es/" hreflang="es" rel="alternate"/>
+<link href="https://linnoff88-dev.github.io/arckhe-microdrama-diario/guia/" hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-microdrama-diario/guia/en/" hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-microdrama-diario/guia/es/" hreflang="es" rel="alternate"/>
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&amp;family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;600&amp;display=swap" rel="stylesheet"/>
 <style>
   :root{
-    --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730;
-    --txt:#e9e9ee; --mut:#9a9aa6; --amb:#E2A23B; --amb2:#f0c070; --sky:#38bdf8; --pro:#cbd5e1;
+    --bg:#0a0a14; --bg2:#14141f; --card:#1a1a2e; --line:#26263a;
+    --txt:#e8e6e0; --mut:#9a97a8; --amb:#6C67BD; --amb2:#aa85b1; --sky:#697B93; --pro:#cbd5e1;
     color-scheme:dark;
   }
   body.light{
-    --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea;
-    --txt:#1a1a22; --mut:#5b5b68; --amb:#b9791d; --amb2:#a16207; --sky:#0369a1; --pro:#b45309;
+    --bg:#0a0a14; --bg2:#14141f; --card:#ffffff; --line:#e1e3ea;
+    --txt:#1a1a22; --mut:#5b5b68; --amb:#6C67BD; --amb2:#6C67BD; --sky:#697B93; --pro:#b45309;
     color-scheme:light;
   }
   body.light .hero .glow{opacity:.5}
@@ -38,8 +39,8 @@
   nav .brand{display:flex;align-items:center;gap:8px;font-family:Sora;font-weight:800;letter-spacing:-.02em;color:var(--amb);white-space:nowrap}
   nav .brand .emoji{font-size:1.25rem}
   nav .sep{color:var(--mut);opacity:.45}
-  nav .inema{color:var(--sky);font-weight:600;font-size:.88rem;font-family:Sora}
-  nav .inema:hover{filter:brightness(1.15)}
+  nav .arckhe{color:var(--sky);font-weight:600;font-size:.88rem;font-family:Sora}
+  nav .arckhe:hover{filter:brightness(1.15)}
   nav .pro{color:var(--pro);font-weight:600;font-size:.88rem;font-family:Sora}
   nav .pro:hover{filter:brightness(1.15)}
   nav .clubpro{display:inline-flex;align-items:center;gap:6px}
@@ -49,7 +50,7 @@
   .lang a{color:var(--mut);padding:.2em .45em;border-radius:6px} .lang a.on{color:var(--amb);background:rgba(226,162,59,.12)}
   .tgl{background:var(--bg2);border:1px solid var(--line);color:var(--txt);width:38px;height:38px;border-radius:10px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;font-size:1.05rem}
   .tgl:hover{border-color:var(--amb)}
-  .btn{display:inline-block;background:var(--amb);color:#1a1206;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
+  .btn{display:inline-block;background:var(--amb);color:#0a0a14;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
   .btn.ghost{background:transparent;color:var(--txt);border:1px solid var(--line)}
   @media(max-width:1300px){nav .links{gap:14px;font-size:.86rem}}
   @media(max-width:1180px){nav .links a.sec[href="#dia"]{display:none}}
@@ -86,7 +87,7 @@
   .step{display:grid;grid-template-columns:46px minmax(0,1fr);gap:16px;margin-bottom:26px}
   .step>div{min-width:0}
   p code,li code,td code{overflow-wrap:anywhere}
-  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#1a1206;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
+  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#0a0a14;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
   .step h3{font-size:1.12rem;margin-bottom:.3em}
   .step p{color:var(--mut);margin:.2em 0 .7em}
   .phase{display:flex;gap:14px;padding:16px 0;border-bottom:1px solid var(--line)}
@@ -130,9 +131,9 @@
 <a class="brand" href="#top"><span class="emoji">🎬</span> microdrama-diario</a>
 <span class="sep">|</span>
 <span class="clubpro">
-<a class="inema" href="https://inema.club" rel="noopener" target="_blank">INEMA.CLUB</a>
+<a class="arckhe" href="https://linnoff88-dev.github.io/arckhe-microdrama-diario" rel="noopener" target="_blank">ARCKHÉ AI</a>
 <span class="sep">-</span>
-<a class="pro" href="https://inema.pro" rel="noopener" target="_blank">PRO</a>
+<a class="pro" href="https://linnoff88-dev.github.io/arckhe-microdrama-diario" rel="noopener" target="_blank">PRO</a>
 </span>
 <div class="links">
 <a class="sec" href="#video">Vídeo</a>
@@ -143,7 +144,7 @@
 <a class="sec" href="#tecnico">Kit (técnico)</a>
 <span class="lang"><a class="on" href="./">PT</a><a href="en/">EN</a><a href="es/">ES</a></span>
 <button aria-label="Alternar tema" class="tgl" id="themeToggle" title="Alternar tema">🌙</button>
-<a class="btn" href="https://github.com/inematds/microdrama-diario" rel="noopener" target="_blank">GitHub</a>
+<a class="btn" href="https://github.com/linnoff88-dev/arckhe-microdrama-diario" rel="noopener" target="_blank">GitHub</a>
 </div>
 </div></nav>
 <header class="hero" id="top">
@@ -155,16 +156,16 @@
 <p class="lead">Novela curta vertical é o que mais prende no Reels, no TikTok e no Shorts. Você quer postar uma todo dia, mas não tem elenco, câmera nem dias para filmar. E a IA sozinha troca o rosto do personagem, fala em inglês e gasta crédito à toa. Com a <strong>micronovela diária</strong>, você escreve a ideia em uma linha e sai um episódio vertical de 1 minuto, com falas em português.</p>
 <div class="cta">
 <a class="btn" href="#episodios">Ver os episódios</a>
-<a class="btn ghost" href="https://github.com/inematds/microdrama-diario" rel="noopener" target="_blank">Ver no GitHub</a>
+<a class="btn ghost" href="https://github.com/linnoff88-dev/arckhe-microdrama-diario" rel="noopener" target="_blank">Ver no GitHub</a>
 </div>
 </div>
-<figure><img alt="Todo dia novela: cena de novela vertical com celular, claquete e luz dourada" src="assets/banner.jpg"/></figure>
+<figure><img alt="Todo dia novela: cena de novela vertical com celular, claquete e luz dourada" src="../capa/capa.png"/></figure>
 </div>
 </header>
 <section class="resumo" id="resumo"><div class="wrap">
 <span class="chip">Em resumo</span>
 <p>Você quer publicar novela curta todo dia, mas não tem atores, câmera nem tempo para filmar. O <strong>microdrama-diario</strong> é um kit grátis para o Claude Code (o assistente de programação da Anthropic que trabalha numa pasta do seu computador): você descreve a série em uma linha e ele escreve os episódios conferidos com 5 regras de história. O Codex (o assistente do ChatGPT que também desenha) faz o storyboard, a página com um quadro de cada cena, e o Kling (um gerador de vídeo por IA) anima os quadros, só depois do seu OK no preço. As falas saem em português (ou no idioma que você escolher no briefing), com a voz de cada personagem no tempo da boca. Você precisa das assinaturas do Claude, do ChatGPT e do Kling, e de alguém que saiba abrir o terminal do computador.</p>
-<figure style="margin:22px 0 0;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img alt="Micronovela diária: ideia em uma linha, roteiro com 5 regras, fichas dos personagens, storyboard, vídeo no Kling, falas em português" loading="lazy" src="assets/banner-grade.jpg" style="width:100%;display:block"/></figure>
+<figure style="margin:22px 0 0;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img alt="Micronovela diária: ideia em uma linha, roteiro com 5 regras, fichas dos personagens, storyboard, vídeo no Kling, falas em português" loading="lazy" src="assets/../capa/capa.png" style="width:100%;display:block"/></figure>
 </div></section>
 <section id="video"><div class="wrap">
 <span class="chip">Vídeo</span>
@@ -288,7 +289,7 @@
 <div class="step"><div class="b">1</div><div>
 <h3>Baixe o kit e crie a série</h3>
 <p>Copie a pasta modelo com o nome da sua série e abra o Claude Code dentro dela.</p>
-<pre><span class="k">git clone https://github.com/inematds/microdrama-diario</span>
+<pre><span class="k">git clone https://github.com/linnoff88-dev/arckhe-microdrama-diario</span>
 <span class="k">cd microdrama-diario</span>
 <span class="k">cp -r serie-modelo minha-serie && cd minha-serie && claude</span></pre>
 </div></div>
@@ -351,8 +352,8 @@
 <div class="wrap">
 <div class="pill">Claude Code</div><div class="pill">Codex</div><div class="pill">Kling</div><div class="pill">Chatterbox</div><div class="pill">MIT</div>
 <p style="margin-top:18px">microdrama-diario — micronovela diária ·
-      <a href="https://github.com/inematds/microdrama-diario">inematds/microdrama-diario</a> ·
-      <a href="https://inema.club">INEMA.CLUB</a></p>
+      <a href="https://github.com/linnoff88-dev/arckhe-microdrama-diario">linnoff88-dev/microdrama-diario</a> ·
+      <a href="https://linnoff88-dev.github.io/arckhe-microdrama-diario">ARCKHÉ AI</a></p>
 </div>
 </footer>
 <script>

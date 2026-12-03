@@ -2,7 +2,7 @@
 
 Kit público: micronovela vertical diária com Claude Code (roteiro + 5 regras) → storyboard Codex → Kling pela assinatura → dublagem PT local → montagem.
 
-- Conta/autor dos commits: `inematds <inematds@gmail.com>`. Público em `inematds/microdrama-diario`; guia em `guia/` (GitHub Pages, raiz do main).
+- Conta/autor dos commits: `linnoff88-dev <linnoff88-dev@gmail.com>`. Público em `linnoff88-dev/microdrama-diario`; guia em `guia/` (GitHub Pages, raiz do main).
 - `serie-modelo/` é a fonte das ferramentas; os `exemplos/*/ferramentas/` são cópias — mudou uma, copie para os exemplos no mesmo commit.
 - Kling gasta crédito: nunca gerar sem o OK do Nei (ou do usuário) no chat; `kling.py` exige `--aprovado`.
 - Sem fonte: nada de autor, comunidade ou aula de terceiros em nenhum arquivo.

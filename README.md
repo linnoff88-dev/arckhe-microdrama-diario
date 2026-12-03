@@ -1,6 +1,6 @@
 # microdrama-diario
 
-[![microdrama-diario — sua novela de 60 segundos, um episódio por dia](guia/assets/banner.jpg)](https://inematds.github.io/microdrama-diario/guia/)
+[![microdrama-diario — sua novela de 60 segundos, um episódio por dia](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-microdrama-diario/guia/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,7 +10,7 @@ Você quer publicar novela curta todo dia, mas não tem atores, câmera nem temp
 
 ## 📖 Guia de uso
 
-Guia completo, com os dois episódios de exemplo: **https://inematds.github.io/microdrama-diario/guia/**
+Guia completo, com os dois episódios de exemplo: **https://linnoff88-dev.github.io/arckhe-microdrama-diario/guia/**
 
 ## O que tem aqui
 

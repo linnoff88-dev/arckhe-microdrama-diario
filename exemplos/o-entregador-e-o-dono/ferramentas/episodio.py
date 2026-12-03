@@ -23,7 +23,7 @@ W, H, FPS = 1080, 1920, 24
 LEGENDA_BASE = 1400          # a legenda termina aqui (px do topo): acima da legenda/botões do app
 COLUNA_DIREITA = 130         # px livres à direita (coluna de botões do app)
 CREDITOS_POR_S = {'720p': 9, '1080p': 15}   # kling-video-v3_0 com som: 720p medido (45 créditos / 5 s); 1080p estimado
-AMARELO, PRETO = '#FACC15', '#0c0c10'
+AMARELO, PRETO = '#FACC15', '#0a0a14'
 
 
 # ---------- leitura ----------
@@ -145,8 +145,8 @@ def quadro(nn):
     feitos = sum((pasta / f'{c["chave"]}.png').exists() for c in cenas)
     pagina = f'''<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{html.escape(titulo_serie())} — storyboard ep {int(nn)}</title><style>
-:root{{--bg:#f4f4f5;--ink:#0c0c10;--muted:#5b5b66;--card:#fff;--line:#e4e4e7}}
-@media (prefers-color-scheme:dark){{:root{{--bg:#0c0c10;--ink:#f4f4f5;--muted:#a1a1aa;--card:#18181b;--line:#27272a}}}}
+:root{{--bg:#f4f4f5;--ink:#0a0a14;--muted:#5b5b66;--card:#fff;--line:#e4e4e7}}
+@media (prefers-color-scheme:dark){{:root{{--bg:#0a0a14;--ink:#f4f4f5;--muted:#a1a1aa;--card:#18181b;--line:#27272a}}}}
 body{{margin:0;padding:24px 16px;background:var(--bg);color:var(--ink);font:15px/1.45 system-ui,sans-serif}}
 h1{{font-size:22px;margin:0 0 4px}} .sub{{color:var(--muted);margin:0 0 20px}}
 .grade{{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:14px}}
