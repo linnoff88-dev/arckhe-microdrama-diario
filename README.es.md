@@ -1,6 +1,6 @@
 # microdrama-diario
 
-[![microdrama-diario — tu telenovela de 60 segundos, un episodio por día](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-microdrama-diario/guia/es/)
+[![microdrama-diario — tu telenovela de 60 segundos, un episodio por día](https://linnoff88-dev.github.io/arckhe-microdrama-diario/guia/)](https://linnoff88-dev.github.io/arckhe-microdrama-diario/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 

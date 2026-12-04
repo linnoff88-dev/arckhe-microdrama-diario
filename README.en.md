@@ -1,6 +1,6 @@
 # microdrama-diario
 
-[![microdrama-diario — your 60-second soap opera, one episode a day](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-microdrama-diario/guia/en/)
+[![microdrama-diario — your 60-second soap opera, one episode a day](https://linnoff88-dev.github.io/arckhe-microdrama-diario/guia/)](https://linnoff88-dev.github.io/arckhe-microdrama-diario/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
